@@ -47,6 +47,9 @@ env:
     DECIDIM_APPLICATION_NAME: "Soiltribes"
     DECIDIM_MAILER_SENDER: no-reply@platoniq.net
     STORAGE_PROVIDER: s3
+    # Decidim 0.31+ storage.yml defaults to public S3 URLs; keep signed URLs
+    # until the bucket and CSP are set up for public reads
+    AWS_PUBLIC: "false"
     DECIDIM_FORCE_SSL: false
     RAILS_ENV: production
     DECIDIM_ENABLE_HTML_HEADER_SNIPPETS: true
